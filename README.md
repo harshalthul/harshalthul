@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ A Data science enthusiast.<br>📚 I'm currently mastering data science.<br>🎯 Target: to make good repos that help more individuals.<br>🎲 Making robust systems with LLM's.<br>🤖 integrating, implementing AI and making small AI agents.</p>
+<p align="left">✨ A Data science enthusiast.<br>📚 I'm currently mastering data science.<br>🎯 Target: to make good repos that help more individuals.<br>🎲 Making robust systems with LLM's.<br>🤖 integrating, implementing AI and making small AI agents.<br>🗿 I introduce AI into my work to make it better/best.</p>
 
 ###
 
